@@ -13,8 +13,8 @@
 <img src="https://img.shields.io/badge/license-MIT-blue" alt="License" />
 </p>
 
-> Practical Assignment 1 for the Client-Side Web Programming course unit of the Software Development CTeSP at ISTEC Porto (academic year 2025/2026).  
-> Developed as a group project.  
+> Practical Assignment 1 for the Client-Side Web Programming course unit of the Software Development CTeSP at ISTEC Porto (academic year 2025/2026). Developed as a group project.  
+> Completed in April 2026.  
 > Unofficial, non-commercial fan work, not affiliated with Capcom (see [Disclaimer](#disclaimer)).
 
 **Live site:** https://sofiaateixeiraa.github.io/umbrella-corporation-site/
